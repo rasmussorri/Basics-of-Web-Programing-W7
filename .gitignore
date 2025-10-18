@@ -1,0 +1,43 @@
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+._*
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Node & web tooling (if added later) ---
+node_modules/
+dist/
+build/
+.tmp/
+.cache/
+coverage/
+.vite/
+.next/
+out/
+.svelte-kit/
+parcel-cache/
+
+# --- Logs ---
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Env / local config ---
+.env
+.env.*
+*.local
+
+# --- Python cache (if you run local scripts) ---
+__pycache__/
+*.py[cod]
+
+# --- Misc temp files ---
+*.swp
+*.swo
+*~
